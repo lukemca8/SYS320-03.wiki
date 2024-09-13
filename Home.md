@@ -11,7 +11,7 @@ Students will learn how to integrate programming into operating system managemen
 * Select the most efficient native commands functions to complete administrative tasks
 
 ## PowerShell Scripts:
-### [[Analyzing Windows Login and Logout Events]]
+### [[WinLogon Analyzer]]
 
 ## Tools:
 ### [[Windows PowerShell ISE]]

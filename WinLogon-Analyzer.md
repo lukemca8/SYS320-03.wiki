@@ -1,4 +1,4 @@
-# Analyzing Windows Login and Logout Events
+# WinLogon Analyzer
 ![image](https://github.com/user-attachments/assets/57de79aa-ec64-444a-a1eb-d6128745730e)
 
 ## Introduction

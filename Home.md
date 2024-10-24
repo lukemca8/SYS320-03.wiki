@@ -16,7 +16,5 @@ Students will learn how to integrate programming into operating system managemen
 ## Tools:
 ### [[Windows PowerShell ISE]]
 
-## Conceptual Research:
-### [[Windows Event Logs]]
 
 

@@ -13,8 +13,7 @@ Students will learn how to integrate programming into operating system managemen
 ## PowerShell Scripts:
 ### [[WinLogon Analyzer]]
 
-## Tools:
-### [[Windows PowerShell ISE]]
+## Bash Scripts:
 
 
 

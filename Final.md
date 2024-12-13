@@ -26,6 +26,8 @@ The IOC Pattern Matching Script is a Bash script that automates the process of f
    - The XPath expression `//tr/td[1]` selects the first `<td>` element from each `<tr>` (table row) in the HTML table.
    - The extracted patterns are stored in the `patterns` variable.
 
+![image](https://github.com/user-attachments/assets/a7172dda-8f0a-456d-aee8-8d38ae32f4a1)
+
 5. **Matching Patterns**:
    - The script reads each pattern from the `patterns` variable using a `while` loop and the `read` command.
    - For each pattern, the script iterates over the `indicators` array using a nested `for` loop.
@@ -34,3 +36,5 @@ The IOC Pattern Matching Script is a Bash script that automates the process of f
 6. **Saving Matching Patterns**:
    - After processing all the patterns, the script prints a message indicating that the matching patterns have been saved to the specified `output_file`.
 
+## Script Execution
+![image](https://github.com/user-attachments/assets/d48bb176-62f5-4bef-b3e6-8638ce6bf308)

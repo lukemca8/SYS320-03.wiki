@@ -33,3 +33,4 @@ The IOC Pattern Matching Script is a Bash script that automates the process of f
 
 6. **Saving Matching Patterns**:
    - After processing all the patterns, the script prints a message indicating that the matching patterns have been saved to the specified `output_file`.
+
